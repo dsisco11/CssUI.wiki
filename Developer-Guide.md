@@ -22,7 +22,7 @@ This is the root namespace of this project and as such it should contain **only*
 Here we place any kind of class or structure defined or derives from the official [CSS specification documents](https://www.w3.org/Style/CSS/specs.en.html).   
 Examples:   
 `ICSSRule` because it was explicitly defined in the [specifications](https://www.w3.org/TR/cssom-1/#the-cssrule-interface).   
-`CssRule` because it's the implementation of an object defined in the specifications.   
+`CssRule` because it's the implementation of `ICSSRule`.   
 `CssTokenizer` because it's the implementation of the parsing process described in the [specifications](https://www.w3.org/TR/css-syntax-3/#tokenization).   
    
    
