@@ -27,6 +27,7 @@ Examples:
    
    
 ### CssUI.Internal   
-Anything thats not forward facing as it were, the user should never *have* to access these things while using the library normally.   
+Anything that's not forward facing as it were, the user should never *have* to access these things while using the library normally.   
 Examples:   
 `AtomicString` This class is used to speed up frequent string lookups within the element property system.   
+`CssValueHash` This class is used to quickly check if a `CssValue` has changed.
