@@ -1,4 +1,4 @@
-If you are reading this page; Thank you for any contribution to this project. it is quite ambitious.   
+If you are reading this page; Thank you for any contribution to this project as the project itsself is quite an undertaking.   
 On this page you will find information & standard practices regarding the development of CssUI.  
 As with any large or collaborative project it is very important that all contributions are consistent in things like class/variable naming, namespace placement, among other things.   
 
